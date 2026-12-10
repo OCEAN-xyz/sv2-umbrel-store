@@ -1,4 +1,4 @@
-## This store allows you to install an experiental release of DATUM Gateway with SV2 support
+## This store allows you to install an <ins>**experiental release**</ins> of DATUM Gateway with SV2 support
 
 ### How to add it to your Umbrel
 
