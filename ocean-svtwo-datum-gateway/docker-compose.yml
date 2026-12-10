@@ -7,7 +7,7 @@ services:
       APP_PORT: 21200
 
   datum:
-    image: ghcr.io/retropex/datum-gateway:v0.5.1@sha256:c254f162b0b09b637e5b53a16eca074998487cb7042a6c93c225a8cc982f53c9
+    image: ghcr.io/retropex/datum-gateway:v0.5.1-sv2@sha256:6377509bf7088fbce89e3add98909080848e8c1bcca294c6206975c50d817f65
     entrypoint: ["/app/datum_gateway"]
     command: ["--config=/app/conf/datum_gateway_config.json"]
     user: 1000:1000
