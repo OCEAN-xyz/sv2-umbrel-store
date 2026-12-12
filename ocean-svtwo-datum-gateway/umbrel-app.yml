@@ -51,7 +51,7 @@ description: >-
     - Stratum URL/Host/Pool: Use your umbrelOS device’s IP address (found in Settings on the umbrelOS home screen) and port 23336.
     e.g., stratum+tcp://192.168.4.56:23336
 
-    - For StratumV2 happen the authority public key and use the port 23336.
+    - For StratumV2 happen the authority public key and use the port 23335.
     e.g., stratum2+tcp://192.168.4.56:23335/9cMkujAfJ6aHv6hG3JnitwDkJ8fndt4MALVUhPZzWr1hsVA8NfY
 
     - Username/Worker: Enter the Bitcoin address for receiving OCEAN rewards. Optionally, add a worker name after a period to identify your miner.
